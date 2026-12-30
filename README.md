@@ -84,6 +84,10 @@ title("SSB-SC Lower Sideband (LSB)");
 
 <img width="1599" height="899" alt="WhatsApp Image 2026-12-29 at 6 58 36 PM (2)" src="https://github.com/user-attachments/assets/703acb16-6e0b-4ab7-88a9-334207eff0dd" />
 
+MARK SPLIT-UP:
+<img width="1599" height="899" alt="WhatsApp Image 2026-12-30 at 2 29 37 PM" src="https://github.com/user-attachments/assets/e94dddd1-8f8a-47ec-a291-a7d666983df9" />
+
+
 
 
 # RESULT
